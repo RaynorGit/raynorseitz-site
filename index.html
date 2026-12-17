@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#87c6fa">
+<title>Raynor Seitz — Personal site</title>
+<meta name="description" content="Raynor Seitz on programming, electronics, markets and life off screen. Swipe through his photos and get to know him.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/ray-0.webp" as="image">
+<link rel="preload" href="assets/sky.webp" as="image">
+<link rel="stylesheet" href="folio.css">
+<script defer src="folio.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="sign" viewBox="0 0 164 63">
+    <g transform="rotate(-6 80 30)" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M9 36C14 23 33 9 36 8C40 6 19 31 13 44C8 55 22 24 27 17M4 22C10 14 59 -2 57 10C55 21 21 29 21 29S56 37 75 52"/>
+    <path d="M52 26C49 19 35 37 42 36Q45 36 54 26Q46 41 59 30L65 25Q55 42 74 28C84 19 73 35 68 42C52 64 45 58 55 48Q68 38 85 29Q97 14 82 35Q100 18 97 26C86 41 104 29 107 26C114 17 121 24 110 31Q104 34 106 25Q113 32 122 24L127 19Q123 23 130 24Q119 37 144 24L158 22"/>
+    <path d="M84 43Q111 36 149 37" stroke-width="1.9"/>
+    </g>
+  </symbol>
+</defs></svg>
+<header>
+ <a class="signature" href="#home" aria-label="Raynor Seitz, home"><svg><use href="#sign"/></svg></a>
+ <nav aria-label="Main">
+   <a href="#home" aria-current="location">Home</a>
+   <a href="#about">About me</a>
+ </nav>
+</header>
+<main>
+<section id="home" aria-label="Home">
+ <div class="sky" aria-hidden="true"></div>
+ <div class="title-wrap"><h1 aria-label="Raynor Seitz">
+        <svg viewBox="-2 -10 984 273" preserveAspectRatio="none" fill="currentColor" fill-rule="evenodd" aria-hidden="true">
+          <path d="M0 41Q40.5 34.72 81 29.48Q151 21.19 151 82.19Q151 123.19 121 140.55Q135.5 186.86 150 233.3Q120.5 236.47 91 240.2Q79 201.71 67 163.32Q63 163.85 59 164.4V244.4Q29.5 248.42 0 253ZM59 78.4V123.4Q65 122.58 71 121.79Q92 119.07 92 96.07Q92 74.07 71 76.79Z"/>
+          <path d="M157 232.55Q180 124.13 203 16.04Q243.5 12.36 284 9.72Q308.5 114.12 333 218.9Q301.5 220.47 270 222.66Q267.5 205.83 265 189.01Q242.5 190.61 220 192.54Q217.5 209.75 215 226.97ZM227 147.95Q242.5 146.66 258 145.52Q250.5 101.07 243 56.66Z"/>
+          <path d="M291 9.27Q321.5 7.35 352 6.01Q365 43.45 378 80.99Q390.5 42.54 403 4.2Q431.5 3.41 460 3.14Q433 68.9 406 135.12V216.12Q376 216.91 346 218.28V137.28Z"/>
+          <path d="M467 3.08Q495 2.88 523 3.17Q548 54.93 573 107.09V4.09Q600.5 4.81 628 6.01V218.01Q600.5 216.81 573 216.09Q547 162.91 521 110.15V215.15Q494 214.89 467 215.08Z"/>
+          <path d="M718 8.23C774 12.77 799 51.11 799 124.11S774 230.77 718 226.23 S637 185.42 637 112.42 S662 4.68 718 8.23ZM718 57.23C702 56.11 699 70.91 699 115.91S702 176.11 718 177.23 S737 163.66 737 118.66 S734 58.42 718 57.23Z"/>
+          <path d="M808 19Q852.5 23.48 897 29.22Q971 39.62 971 100.62Q971 141.62 938 150.76Q958.5 201.67 979 252.85Q945.5 247.66 912 243.18Q896.5 201.11 881 159.2Q875.5 158.52 870 157.85V237.85Q839 234.13 808 231ZM870 71.85V116.85Q878 117.82 886 118.82Q908 121.65 908 98.65Q908 76.65 886 73.82Z"/>
+        </svg>
+      </h1></div>
+ <div class="hero-faces">
+   <button class="portrait" aria-label="Change portrait. Drag or tap for the next photo.">
+     <img decoding="async" src="assets/ray-0.webp" fetchpriority="high" draggable="false" alt="Raynor taking a sip at a café">
+   </button>
+ </div>
+ <div class="doodle" aria-hidden="true">that's me!
+        <svg viewBox="0 0 146 75" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6">
+          <path d="M3 3C2 30 57 71 74 36C87 7 30 26 68 53Q92 69 138 54M119 42Q133 52 142 53Q134 57 123 71"/>
+        </svg>
+      </div>
+ <div class="intro"><p>Hey, I’m Raynor Seitz.</p><span>I trade the markets and build hardware.</span>
+ <a href="#about" class="more">More about me<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M12 3v18"/></svg></a></div>
+ <div class="fan" role="group" aria-label="Choose a portrait">
+   <button aria-pressed="true" aria-label="Café photo"><span><img decoding="async" alt="" draggable="false" src="assets/ray-0.webp"></span></button>
+   <button aria-pressed="false" aria-label="Museum photo"><span><img decoding="async" alt="" draggable="false" src="assets/ray-1.webp"></span></button>
+   <button aria-pressed="false" aria-label="White tee photo"><span><img decoding="async" alt="" draggable="false" src="assets/ray-2.webp"></span></button>
+ </div>
+</section>
+<section id="about" aria-labelledby="about-heading">
+ <div class="spread">
+   <div class="about-title">
+    <h2 id="about-heading">About me</h2>
+    <span class="bio-hint" aria-hidden="true">
+     <svg viewBox="0 0 92 42">
+      <path pathLength="1" d="M88 4C80 25 50 39 44 21C39 6 60 9 51 26C43 42 16 39 4 26M15 23L3 25L10 36"/>
+     </svg>
+    </span>
+   </div>
+   <div class="album">
+    <button class="prints" aria-label="Flip through my photos. Click, swipe or use the arrow keys.">
+     <span class="print" data-depth="0"><img decoding="async" fetchpriority="low" loading="lazy" src="assets/print-1.webp" draggable="false" alt="Raynor holding a sword in a museum"></span>
+     <span class="print" data-depth="1" aria-hidden="true"><img decoding="async" fetchpriority="low" loading="lazy" src="assets/print-0.webp" draggable="false" alt="Raynor having a drink at a café"></span>
+     <span class="print" data-depth="2" aria-hidden="true"><img decoding="async" src="assets/ray-2.webp" draggable="false" alt="Raynor in a white T-shirt"></span>
+    </button>
+    <div class="photo-dots" role="group" aria-label="Choose a print">
+      <button aria-label="Museum print" aria-pressed="true"></button><button aria-label="Café print" aria-pressed="false"></button><button aria-label="Portrait print" aria-pressed="false"></button>
+    </div>
+   </div>
+   <div class="bio">
+    <p class="autobiography">
+     <span class="sentence">I love <button type="button" class="word" aria-expanded="false" aria-controls="programming">programming</button> because I can build things I wish existed.</span>
+     <span class="aside" id="programming" aria-hidden="true" inert><span><span>I was hooked on writing code long before I started using AI. Now I can try out more ideas and turn my favourites into working products.</span></span></span>
+     <span class="sentence">I like tinkering with <button type="button" class="word" aria-expanded="false" aria-controls="electronics">electronics</button> and exploring <button type="button" class="word" aria-expanded="false" aria-controls="finance">finance &amp; crypto</button>.</span>
+     <span class="aside" id="electronics" aria-hidden="true" inert><span><span>My favourite part is seeing something move because of code I wrote. I work with Arduino, ESP32, Raspberry Pi and servos. My latest builds were a bipedal robot and a hardware ledger for my LoRa-based cryptographic currency.</span></span></span>
+     <span class="aside" id="finance" aria-hidden="true" inert><span><span>I research the markets and analyse the data, then use code to execute my trades. I love backtesting strategies and exploring quantitative finance, especially Monte Carlo simulations. One day I’d like to build a model as influential as Black–Scholes.</span></span></span>
+     <span class="sentence"><button type="button" class="word" aria-expanded="false" aria-controls="off-screen">Off screen</button>, I’m usually on my bike or hanging out with friends.</span>
+     <span class="aside" id="off-screen" aria-hidden="true" inert><span><span>My favourite rides start with a text to a friend and no real plan. We just pick a direction and see where we end up.</span></span></span>
+    </p>
+   </div>
+ </div>
+ <footer><span>© Raynor Seitz 2026</span><a href="#home">Back to top</a></footer>
+</section>
+</main>
+</body>
+</html>

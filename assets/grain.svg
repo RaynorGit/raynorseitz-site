@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="176" viewBox="0 0 176 176">
+ <filter id="fiber" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency=".83" numOctaves="3" stitchTiles="stitch"/>
+  <feColorMatrix type="saturate" values="0"/>
+ </filter>
+ <path filter="url(#fiber)" d="M0 0h176v176H0z"/>
+</svg>
